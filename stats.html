@@ -1,7 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Button taps · angelwaller.com</title>
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="icon" href="favicon.ico">
 <style>body{margin:0;background:#0a0a0a;color:#f5f5f5;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
 .w{max-width:620px;margin:0 auto;padding:24px 16px}h1{font-size:1.2rem;letter-spacing:.08em;margin:0 0 4px}h1 b{color:#FF2A2A}
@@ -13,7 +14,7 @@ td.n{text-align:right;font-weight:800;color:#FF2A2A;font-variant-numeric:tabular
 <table><thead><tr><th>#</th><th>Button</th><th style="text-align:right">Taps</th></tr></thead><tbody id="rows"></tbody></table>
 <p class="tot" id="tot"></p><button id="rf" type="button">Refresh</button></div>
 <script>
-var KEYS=[["tap-instagram", "INSTAGRAM"], ["tap-soror", "SOROR"], ["tap-venmo", "VENMO"], ["tap-cash-app", "CASH APP"]],API='https://abacus.jasoncameron.dev/get/angelwaller.com/';
+var KEYS=[["tap-instagram", "INSTAGRAM"], ["tap-soror", "SOROR BY SATASHA"], ["tap-venmo", "VENMO"], ["tap-cash-app", "CASH APP"]],API='https://abacus.jasoncameron.dev/get/angelwaller.com/';
 function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function load(){document.getElementById('upd').textContent='loading…';
  Promise.all(KEYS.map(function(k){return fetch(API+encodeURIComponent(k[0]),{cache:'no-store'}).then(function(r){return r.ok?r.json():{value:0};}).then(function(j){return{t:k[1],n:Number(j.value)||0};}).catch(function(){return{t:k[1],n:0,err:1};});}))
