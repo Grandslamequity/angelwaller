@@ -14,7 +14,7 @@ td.n{text-align:right;font-weight:800;color:#FF2A2A;font-variant-numeric:tabular
 <table><thead><tr><th>#</th><th>Button</th><th style="text-align:right">Taps</th></tr></thead><tbody id="rows"></tbody></table>
 <p class="tot" id="tot"></p><button id="rf" type="button">Refresh</button></div>
 <script>
-var KEYS=[["tap-instagram", "INSTAGRAM"], ["tap-soror", "SOROR BY SATASHA"], ["tap-venmo", "VENMO"], ["tap-cash-app", "CASH APP"]],API='https://abacus.jasoncameron.dev/get/angelwaller.com/';
+var KEYS=[["tap-instagram", "INSTAGRAM"], ["tap-email", "EMAIL"], ["tap-soror", "SOROR BY SATASHA"], ["tap-venmo", "VENMO"], ["tap-cash-app", "CASH APP"]],API='https://abacus.jasoncameron.dev/get/angelwaller.com/';
 function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function load(){document.getElementById('upd').textContent='loading…';
  Promise.all(KEYS.map(function(k){return fetch(API+encodeURIComponent(k[0]),{cache:'no-store'}).then(function(r){return r.ok?r.json():{value:0};}).then(function(j){return{t:k[1],n:Number(j.value)||0};}).catch(function(){return{t:k[1],n:0,err:1};});}))
