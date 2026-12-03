@@ -12,7 +12,7 @@
 <meta name="twitter:title" content="Angel Waller">
 <meta name="twitter:description" content="Dancing with the STAR">
 <meta name="twitter:image" content="https://angelwaller.com/assets/angel-main.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Angel Waller","url":"https://angelwaller.com/","image":"https://angelwaller.com/assets/angel-main.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"Texas Tech University"},"sameAs":["https://instagram.com/angelxwaller"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Angel Waller","url":"https://angelwaller.com/","image":"https://angelwaller.com/assets/angel-main.jpg","sameAs":["https://instagram.com/angelxwaller"]}</script>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" href="favicon.ico">
@@ -94,7 +94,6 @@ body.lock{overflow:hidden}
 </style></head><body><div class="wrap">
 <header><img class="av" src="assets/angel-main.jpg" alt="Angel Waller"><h1>ANGEL WALLER</h1>
 <p class="kicker">She isnt in KANSAS anymore</p>
-<p class="bio">TEXAS TECH UNIVERSITY</p>
 <p class="tagline"><span class="q">&ldquo;</span>Dancing with the STAR<span class="q">&rdquo;</span></p>
 <nav class="soc"><a href="https://instagram.com/angelxwaller" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" data-k="tap-instagram"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><defs><radialGradient id="ig-g" cx="0.3" cy="1.07" r="1.2"><stop offset="0" stop-color="#FCEC65"/><stop offset="0.18" stop-color="#FCAF45"/><stop offset="0.45" stop-color="#FD1D1D"/><stop offset="0.7" stop-color="#C13584"/><stop offset="1" stop-color="#405DE6"/></radialGradient></defs><rect width="24" height="24" rx="6.5" fill="url(#ig-g)"/><rect x="6.4" y="6.4" width="11.2" height="11.2" rx="3.3" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="2.85" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.35" cy="7.65" r="1.05" fill="#fff"/></svg></a></nav></header>
 <main><section id="links"><div class="links">
@@ -271,10 +270,10 @@ var c=document.createElement('canvas');c.id='fireworks';c.setAttribute('aria-hid
       puffs.push({x:cx+Math.cos(a)*d,y:cy+Math.sin(a)*d*.85,vx:Math.cos(a)*rnd(1.4,3),vy:Math.sin(a)*rnd(1.1,2.4)-.25,r:rnd(.14,.24)*M,gr:rnd(.0035,.007)*M,a:rnd(.42,.62),born:now+rnd(0,140)});}
     for(var k=0;k<5;k++)puffs.push({x:cx+rnd(-.08,.08)*W,y:cy+rnd(-.06,.06)*H,vx:rnd(-.8,.8),vy:rnd(-.9,.1),r:rnd(.1,.16)*M,gr:rnd(.004,.008)*M,a:rnd(.5,.65),born:now});}
 
-  // "I'm ANGEL" title sprite (pre-rendered once; cheap per frame)
+  // "I’m ANGEL and I can DANCE" title sprite (pre-rendered once; cheap per frame)
   var T=null;
   function buildText(){
-    var lines=["I'm ANGEL"],FONT='900 100px Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif';
+    var lines=["I’m ANGEL","and I can DANCE"],FONT='900 100px Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif';
     var m=document.createElement('canvas').getContext('2d');m.font=FONT;var mw=0;for(var i=0;i<lines.length;i++)mw=Math.max(mw,m.measureText(lines[i]).width);
     var fs=Math.min(100*(W*.86)/mw,H*.17,170),lh=fs*1.08,pad=fs*.45,font=FONT.replace('100px',fs.toFixed(1)+'px');
     var tw=Math.ceil(mw*fs/100+pad*2),th=Math.ceil(lh*lines.length+pad*2),R=dpr;
