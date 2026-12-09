@@ -93,7 +93,9 @@ button.link{width:100%;font:inherit;font-weight:700;cursor:pointer;text-align:le
 .done p{font-size:1.1rem;font-weight:700}
 body.lock{overflow:hidden}
 
-.intro-vid{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;background:#000;pointer-events:none;z-index:40}
+.intro-vid{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;background:#000;pointer-events:none;z-index:40}
+/* Viewports wider (relative to height) than the 9:16 video: show the whole frame, black bars at the sides. */
+@media (min-aspect-ratio: 9/16){.intro-vid{object-fit:contain}}
 
 </style></head><body><div class="wrap">
 <header><img class="av" src="assets/angel-main.jpg" alt="Angel Waller"><h1>ANGEL WALLER</h1>
@@ -104,7 +106,7 @@ body.lock{overflow:hidden}
 <a class="link" data-k="tap-venmo" href="https://venmo.com/u/Angel-Waller-2" target="_blank" rel="noopener"><img src="assets/venmo.png" alt=""><span class="lt">VENMO</span><span class="arr">&rsaquo;</span></a>
 <a class="link" data-k="tap-cash-app" href="https://cash.app/$angelwallerr" target="_blank" rel="noopener"><img src="assets/cashapp.png" alt=""><span class="lt">CASH APP</span><span class="arr">&rsaquo;</span></a>
 </div></section></main>
-<footer>&copy; Angel Waller<p class="visits" id="visits" aria-live="polite">Visitors: <b id="visits-n">521</b></p></footer>
+<footer>&copy; Angel Waller<p class="visits" id="visits" aria-live="polite">Visitors: <b id="visits-n">563</b></p></footer>
 <section class="share" aria-labelledby="share-h"><h2 id="share-h">SHARE <span>MY</span> PAGE</h2>
 <button type="button" id="share-qr" aria-label="Share angelwaller.com"><img src="assets/share-qr.png" width="200" height="200" alt="QR code for angelwaller.com" loading="lazy"></button>
 <p class="cap" id="share-cap">Scan or tap to share &middot; angelwaller.com</p></section></div>
@@ -129,7 +131,7 @@ body.lock{overflow:hidden}
 <script>
 
 (function(){
-  var API='https://abacus.jasoncameron.dev/',NS='angelwaller.com',KEY='visitors',FLAG='aw_visitors_counted',CACHE='aw_visitors_last',BASE=500,FALLBACK=521,TIMEOUT=10000;
+  var API='https://abacus.jasoncameron.dev/',NS='angelwaller.com',KEY='visitors',FLAG='aw_visitors_counted',CACHE='aw_visitors_last',BASE=500,FALLBACK=563,TIMEOUT=10000;
   var n=document.getElementById('visits-n'),counted=false,cached=null;
   try{counted=sessionStorage.getItem(FLAG)==='1';}catch(e){}
   try{cached=localStorage.getItem(CACHE);}catch(e){}
